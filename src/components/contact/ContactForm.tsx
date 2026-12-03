@@ -35,6 +35,7 @@ export function ContactForm({ t, locale }: ContactFormProps) {
           inquiryType: formData.get("inquiryType"),
           message: formData.get("message"),
           language: locale,
+          website: formData.get("website"),
         }),
       });
 
@@ -103,6 +104,14 @@ export function ContactForm({ t, locale }: ContactFormProps) {
           />
         </div>
       ))}
+      {/* Trap field: invisible to people and screen readers, so only bots and
+          auto-fill tools fill it in. Kept out of display:none, which some bots skip. */}
+      <div aria-hidden="true" className="absolute w-px h-px overflow-hidden opacity-0 pointer-events-none">
+        <label>
+          Website
+          <input type="text" name="website" tabIndex={-1} autoComplete="off" />
+        </label>
+      </div>
       <div className="flex flex-col gap-2.5">
         <label className="text-[0.62rem] tracking-[0.32em] text-gold/90 uppercase font-medium">
           {t.inquiryType}

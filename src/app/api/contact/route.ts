@@ -10,6 +10,7 @@ interface ContactBody {
   inquiryType: string;
   message: string;
   language?: string;
+  website?: string;
 }
 
 // Zero-width non-joiners between characters stop mail clients (e.g. Gmail)
@@ -37,14 +38,21 @@ export async function POST(request: NextRequest) {
 
   const toAddress = process.env.GMAIL_USER || "sales@supplement-sales.jp";
 
+  // 人には見えない罠の欄（website）が埋まっていたら自動入力の疑い。
+  // 本物を取りこぼしていないか確かめられるよう、捨てずに件名に印を付けて社内に届け、自動返信は送らない
+  const suspected = typeof body.website === "string" && body.website.trim() !== "";
+
   try {
     // 1. 社内通知メール
     await transporter.sendMail({
       from: `"株式会社サプリ販売 ウェブサイト" <${toAddress}>`,
       to: toAddress,
       replyTo: body.email,
-      subject: `【お問い合わせ】${body.inquiryType || "一般"} - ${body.company} ${body.name}様`,
+      subject: `${suspected ? "【迷惑の疑い】" : ""}【お問い合わせ】${body.inquiryType || "一般"} - ${body.company} ${body.name}様`,
       text: [
+        ...(suspected
+          ? [`※人には見えない欄に入力がありました（自動入力の疑い・自動返信は未送信）: ${body.website}`, ""]
+          : []),
         "=== 新しいお問い合わせ ===",
         "",
         `会社名: ${body.company}`,
@@ -62,6 +70,10 @@ export async function POST(request: NextRequest) {
         "このメールは supplement-sales.jp のお問い合わせフォームから自動送信されました。",
       ].join("\n"),
     });
+
+    if (suspected) {
+      return NextResponse.json({ success: true });
+    }
 
     // 2. お問い合わせ者への自動返信メール
     await transporter.sendMail({
