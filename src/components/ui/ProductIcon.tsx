@@ -89,6 +89,16 @@ export function ProductIcon({ slug, className = "w-9 h-9" }: ProductIconProps) {
           <path {...stroke} d="M24 8c-2-2-3-4-3-6M24 8c2-2 3-4 3-6" />
         </svg>
       );
+    case "coenzyme-q10":
+      return (
+        <svg viewBox="0 0 48 48" className={className} aria-hidden="true">
+          <path {...stroke} d="M24 7c-6 8-11 14-11 21a11 11 0 0 0 22 0c0-7-5-13-11-21Z" />
+          <circle cx="20" cy="29" r="1.2" fill="currentColor" />
+          <circle cx="27" cy="25" r="1.2" fill="currentColor" />
+          <circle cx="26" cy="33" r="1.2" fill="currentColor" />
+          <circle cx="21" cy="21" r="0.9" fill="currentColor" />
+        </svg>
+      );
     case "eye-lift":
       return (
         <svg viewBox="0 0 48 48" className={className} aria-hidden="true">

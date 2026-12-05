@@ -558,6 +558,31 @@ const ms: Dictionary = {
         "India",
       ],
     },
+    "coenzyme-q10": {
+      category: "KOENZIM BOLEH SEBAR DALAM AIR",
+      name: "Koenzim Q10 Boleh Sebar Air 15%",
+      subName: "Water-Dispersible Coenzyme Q10 15%",
+      shortDescription: "CoQ10 yang sukar bercampur dengan air, kini dalam bentuk serbuk yang mudah tersebar dalam air. Bahan mentah gred 15% dari EU, sedia untuk minuman serbuk, pek stik dan tablet berbuih.",
+      description: "\"Kami mahu menambah CoQ10 ke dalam minuman atau serbuk, tetapi ia tidak bercampur dengan air dan membentuk ketulan.\" Bahan ini menyelesaikan masalah tersebut. Koenzim Q10 secara semula jadi larut lemak, jadi sukar dirumus ke dalam produk yang dilarutkan dalam air sebelum diminum. Bahan buatan EU ini memerangkap CoQ10 di dalam β-siklodekstrin, menjadikannya serbuk yang mudah tersebar dalam air. Dengan kandungan 15% CoQ10, ia sesuai untuk produk yang dibancuh dengan air seperti minuman serbuk, pek stik dan sachet, serta tablet berbuih. Dalam kajian perbandingan yang diterbitkan oleh pengeluar, penyerapannya dilaporkan kira-kira 4 kali ganda berbanding CoQ10 kristal biasa (median), dan ia dikatakan hampir tidak menjejaskan rasa atau aroma produk akhir. CoQ10 yang boleh diminum: pilihan baharu untuk rangkaian produk anda.",
+      features: [
+        "Diseragamkan pada 15% CoQ10",
+        "Kompleks inklusi β-siklodekstrin: mudah tersebar dalam air tanpa berketul",
+        "Penyerapan kira-kira 4 kali ganda berbanding CoQ10 kristal (median) dalam kajian perbandingan yang diterbitkan oleh pengeluar",
+        "Hampir tidak menjejaskan rasa dan aroma produk akhir",
+        "Diimport daripada pengeluar EU; COA dan dokumen kualiti lain boleh disemak",
+      ],
+      applications: [
+        "Minuman serbuk",
+        "Pek stik dan sachet",
+        "Tablet berbuih",
+        "Minuman berfungsi",
+        "Produk tenusu",
+        "Bar nutrisi dan bijirin",
+      ],
+      origins: [
+        "Eropah (EU)",
+      ],
+    },
     "eye-lift": {
       category: "PRODUK OFTALMIK",
       name: "Titisan Mata EYE LIFT",

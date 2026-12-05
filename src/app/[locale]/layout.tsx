@@ -70,6 +70,8 @@ export async function generateMetadata({
       "アシュワガンダ",
       "ガルシニアカンボジア",
       "ブロメライン",
+      "コエンザイムQ10",
+      "水溶性CoQ10",
       "B2B原料販売",
       "輸入販売",
       "製造販売",

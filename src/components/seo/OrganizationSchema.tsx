@@ -21,7 +21,7 @@ export function OrganizationSchema() {
     },
     image: `${SITE_URL}/images/og-image.png`,
     description:
-      "サプリメント・健康食品・化粧品の原材料の輸入販売および製造販売を行うB2B専門商社。赤ビーツ粉末、ボスウェリアセラータ、アシュワガンダ、アンセリン、ギムネマ・シルベスタ、ガルシニア・カンボジア、ブロメライン、植物性コラーゲン等を取り扱い、ホームページに掲載していない原料の調達相談、サンプル・小ロット、品質資料（COA）の確認にも対応。",
+      "サプリメント・健康食品・化粧品の原材料の輸入販売および製造販売を行うB2B専門商社。赤ビーツ粉末、ボスウェリアセラータ、アシュワガンダ、アンセリン、ギムネマ・シルベスタ、ガルシニア・カンボジア、ブロメライン、植物性コラーゲン、水分散性コエンザイムQ10等を取り扱い、ホームページに掲載していない原料の調達相談、サンプル・小ロット、品質資料（COA）の確認にも対応。",
     foundingDate: "2024",
     address: {
       "@type": "PostalAddress",
@@ -74,6 +74,7 @@ export function OrganizationSchema() {
       "アシュワガンダ",
       "ガルシニア・カンボジア",
       "ブロメライン",
+      "コエンザイムQ10",
       "機能性原料",
       "B2B原料販売",
       "原料輸入販売",
@@ -85,6 +86,7 @@ export function OrganizationSchema() {
       "Ashwagandha",
       "Garcinia Cambogia",
       "Bromelain",
+      "Coenzyme Q10",
       "Supplement raw materials",
     ],
     sameAs: [],
@@ -192,6 +194,11 @@ export function OrganizationSchema() {
           "@type": "OfferCatalog",
           name: "ブロメラインエキス (Bromelain Extract)",
           description: "2500GDU規格のパイナップル由来消化酵素",
+        },
+        {
+          "@type": "OfferCatalog",
+          name: "水分散性コエンザイムQ10 15% (Water-Dispersible Coenzyme Q10 15%)",
+          description: "水によく分散するCoQ10 15%規格の粉末原料",
         },
       ],
     },

@@ -558,6 +558,31 @@ const en: Dictionary = {
         "India",
       ],
     },
+    "coenzyme-q10": {
+      category: "WATER-DISPERSIBLE COENZYME",
+      name: "Water-Dispersible Coenzyme Q10 15%",
+      subName: "水分散性コエンザイムQ10 15%",
+      shortDescription: "CoQ10, which barely mixes with water, as a powder that disperses well in water. A 15% grade ingredient from the EU, ready for powder drinks, stick packs and effervescent tablets.",
+      description: "\"We want CoQ10 in our drink or powder, but it won't mix with water and forms lumps.\" This ingredient solves exactly that problem. Coenzyme Q10 is naturally fat-soluble, which has made it hard to formulate into products that are dissolved in water before drinking. This EU-made ingredient encloses CoQ10 in β-cyclodextrin, turning it into a powder that disperses well in water. Containing 15% CoQ10, it suits products that are mixed with water, such as powder drinks, stick packs and sachets, and effervescent tablets. In comparative studies published by the manufacturer, its absorption was reported to be about 4 times that of standard crystalline CoQ10 (median), and it is said to have little effect on the taste or aroma of the finished product. CoQ10 you can drink: a new option for your product line.",
+      features: [
+        "Standardized to 15% CoQ10",
+        "β-cyclodextrin inclusion: disperses well in water without lumping",
+        "About 4x the absorption of crystalline CoQ10 (median) in comparative studies published by the manufacturer",
+        "Little effect on the taste or aroma of the finished product",
+        "Imported from an EU manufacturer; COA and other quality documents available for review",
+      ],
+      applications: [
+        "Powder drinks",
+        "Stick packs and sachets",
+        "Effervescent tablets",
+        "Functional beverages",
+        "Dairy products",
+        "Nutrition bars and cereals",
+      ],
+      origins: [
+        "Europe (EU)",
+      ],
+    },
     "eye-lift": {
       category: "OPHTHALMIC PRODUCT",
       name: "EYE LIFT Eye Drops",

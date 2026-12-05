@@ -558,6 +558,31 @@ const id: Dictionary = {
         "India",
       ],
     },
+    "coenzyme-q10": {
+      category: "WATER-DISPERSIBLE COENZYME",
+      name: "Koenzim Q10 Terdispersi Air 15%",
+      subName: "Water-Dispersible Coenzyme Q10 15%",
+      shortDescription: "CoQ10 yang sulit bercampur dengan air, kini berupa bubuk yang mudah terdispersi dalam air. Bahan baku grade 15% dari Uni Eropa, siap untuk minuman bubuk, kemasan stik, dan tablet effervescent.",
+      description: "\"Kami ingin menambahkan CoQ10 ke minuman atau produk bubuk, tetapi tidak bercampur dengan air dan menggumpal.\" Bahan baku ini mengatasi masalah tersebut. Koenzim Q10 pada dasarnya larut dalam lemak, sehingga sulit diformulasikan ke dalam produk yang dilarutkan dalam air sebelum diminum. Bahan baku buatan Uni Eropa ini menyelubungi CoQ10 dalam β-siklodekstrin sehingga menjadi bubuk yang mudah terdispersi dalam air. Dengan kandungan CoQ10 15%, bahan ini cocok untuk produk yang diseduh dengan air, seperti minuman bubuk, kemasan stik dan sachet, serta tablet effervescent. Dalam studi perbandingan yang dipublikasikan oleh produsen, penyerapannya dilaporkan sekitar 4 kali lipat dibanding CoQ10 kristal biasa (median), dan disebut hampir tidak memengaruhi rasa maupun aroma produk akhir. CoQ10 yang bisa diminum: pilihan baru untuk lini produk Anda.",
+      features: [
+        "Terstandardisasi 15% CoQ10",
+        "Kompleks inklusi β-siklodekstrin: mudah terdispersi dalam air tanpa menggumpal",
+        "Penyerapan sekitar 4 kali lipat CoQ10 kristal (median) dalam studi perbandingan yang dipublikasikan produsen",
+        "Hampir tidak memengaruhi rasa dan aroma produk akhir",
+        "Diimpor dari produsen di Uni Eropa; COA dan dokumen mutu lainnya dapat diperiksa",
+      ],
+      applications: [
+        "Minuman bubuk",
+        "Kemasan stik dan sachet",
+        "Tablet effervescent",
+        "Minuman fungsional",
+        "Produk susu",
+        "Bar nutrisi dan sereal",
+      ],
+      origins: [
+        "Eropa (Uni Eropa)",
+      ],
+    },
     "eye-lift": {
       category: "OPHTHALMIC PRODUCT",
       name: "Obat Tetes Mata EYE LIFT",

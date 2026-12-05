@@ -558,6 +558,31 @@ const vi: Dictionary = {
         "Ấn Độ",
       ],
     },
+    "coenzyme-q10": {
+      category: "WATER-DISPERSIBLE COENZYME",
+      name: "Coenzyme Q10 phân tán trong nước 15%",
+      subName: "Water-Dispersible Coenzyme Q10 15%",
+      shortDescription: "CoQ10 vốn khó hòa vào nước, nay ở dạng bột phân tán tốt trong nước. Nguyên liệu tiêu chuẩn 15% từ EU, dùng ngay cho đồ uống dạng bột, gói stick và viên sủi.",
+      description: "\"Chúng tôi muốn bổ sung CoQ10 vào đồ uống hoặc sản phẩm dạng bột, nhưng nó không hòa vào nước và bị vón cục.\" Nguyên liệu này giải quyết chính vấn đề đó. Coenzyme Q10 vốn tan trong dầu, nên rất khó đưa vào các sản phẩm được pha với nước trước khi uống. Nguyên liệu sản xuất tại EU này bao CoQ10 trong β-cyclodextrin, biến nó thành dạng bột phân tán tốt trong nước. Với hàm lượng CoQ10 15%, nguyên liệu phù hợp cho các sản phẩm pha với nước như đồ uống dạng bột, gói stick và gói nhỏ, viên sủi. Trong các nghiên cứu so sánh do nhà sản xuất công bố, khả năng hấp thu được ghi nhận cao gấp khoảng 4 lần so với CoQ10 dạng tinh thể thông thường (trung vị), và nguyên liệu được cho là hầu như không ảnh hưởng đến hương vị của thành phẩm. CoQ10 dạng uống: một lựa chọn mới cho dòng sản phẩm của quý công ty.",
+      features: [
+        "Tiêu chuẩn hóa hàm lượng CoQ10 15%",
+        "Phức hợp bao β-cyclodextrin: phân tán tốt trong nước, không vón cục",
+        "Hấp thu gấp khoảng 4 lần CoQ10 dạng tinh thể (trung vị) theo nghiên cứu so sánh do nhà sản xuất công bố",
+        "Hầu như không ảnh hưởng đến vị và mùi của thành phẩm",
+        "Nhập khẩu từ nhà sản xuất tại EU; có thể xem COA và các tài liệu chất lượng khác",
+      ],
+      applications: [
+        "Đồ uống dạng bột",
+        "Gói stick và gói nhỏ",
+        "Viên sủi",
+        "Đồ uống chức năng",
+        "Sản phẩm từ sữa",
+        "Thanh dinh dưỡng và ngũ cốc",
+      ],
+      origins: [
+        "Châu Âu (EU)",
+      ],
+    },
     "eye-lift": {
       category: "OPHTHALMIC PRODUCT",
       name: "Thuốc nhỏ mắt EYE LIFT",
